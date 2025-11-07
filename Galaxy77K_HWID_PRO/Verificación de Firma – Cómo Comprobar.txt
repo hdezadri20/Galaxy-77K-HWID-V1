@@ -1,0 +1,1 @@
+Instrucciones de verificación de firma digital (coloca aquí tu certificado cuando firmes el EXE).

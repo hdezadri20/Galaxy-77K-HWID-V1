@@ -1,0 +1,8 @@
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\LoaderWindow.baml
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\LoaderWindow.g.cs
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\Galaxy77K_HWID_PRO_MarkupCompile.cache
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\Galaxy77K_HWID_PRO.g.resources
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\Galaxy77K_HWID_PRO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\Galaxy77K_HWID_PRO.AssemblyInfoInputs.cache
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\Galaxy77K_HWID_PRO.AssemblyInfo.cs
+C:\Users\hdeza\OneDrive\Escritorio\Galaxy77K_HWID_PRO\Project\obj\Debug\net8.0-windows\Galaxy77K_HWID_PRO.csproj.CoreCompileInputs.cache
